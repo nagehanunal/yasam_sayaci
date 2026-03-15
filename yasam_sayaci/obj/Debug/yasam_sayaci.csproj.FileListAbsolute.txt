@@ -1,0 +1,10 @@
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\bin\Debug\yasam_sayaci.exe.config
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\bin\Debug\yasam_sayaci.exe
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\bin\Debug\yasam_sayaci.pdb
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.csproj.AssemblyReference.cache
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.Form1.resources
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.Properties.Resources.resources
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.csproj.GenerateResource.cache
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.csproj.CoreCompileInputs.cache
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.exe
+C:\Users\unaln\source\repos\yasam_sayaci\yasam_sayaci\obj\Debug\yasam_sayaci.pdb
